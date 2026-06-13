@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="box">
+    <h2>Contact Page</h2>
+    <p>
+        If you want to book catering service or ask about menu details, you can
+        contact us using the details below.
+    </p>
+
+    <h3>Contact Details</h3>
+    <p><strong>Email:</strong> jesseljerald30@gmail.com</p>
+    <p><strong>Phone:</strong> +91 98765 43210</p>
+    <p><strong>Address:</strong> Main Road, City Center</p>
+
+    <h3>Send Message</h3>
+    <form>
+        <label>Name:</label><br>
+        <input type="text" name="name"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Message:</label><br>
+        <textarea name="message" rows="4"></textarea><br><br>
+
+        <button type="button">Submit</button>
+    </form>
+</div>
+{% endblock %}
